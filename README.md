@@ -118,7 +118,7 @@ I am 25 years old Fullstack developer who keen on design on websites (feeling of
 - SQL/MySQL
 - Python
 - Google Cloud Platform
-- GitHub Fundamentals
+- GitHub Fundamentals (Cerftication)
 
 
 ## 📈 Github statistics
